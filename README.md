@@ -69,12 +69,6 @@ business insights:
 
 • Customers with higher monthly charges show increased churn.
 
-Future Improvements:
-• Add machine learning churn prediction
-
-• Deploy on Streamlit Cloud
-
-• Add advanced filters
 
 • Create downloadable reports
 
